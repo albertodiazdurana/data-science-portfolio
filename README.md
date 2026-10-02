@@ -42,7 +42,7 @@ The top three projects form a single system built on [Take AI Bite](https://gith
 
 ## Featured Projects
 
-### SQL Query Agent — Natural Language to SQL with Local LLMs
+### SQL Query Agent: Natural Language to SQL with Local LLMs
 **[Repository](https://github.com/albertodiazdurana/sql-query-agent-ollama)** | LangChain, LangGraph, Ollama, SQLGlot, Streamlit, Docker
 
 A text-to-code generation testbed; self-correcting agentic system that converts natural language to SQL, running entirely on local open-source models via Ollama.
@@ -59,7 +59,7 @@ A text-to-code generation testbed; self-correcting agentic system that converts 
 
 ---
 
-### DSM Graph Explorer — Documentation Integrity Validator
+### DSM Graph Explorer: Documentation Integrity Validator
 **[Repository](https://github.com/albertodiazdurana/dsm-graph-explorer)** | Python, pytest, FalkorDB, NetworkX
 
 Repository integrity validator and graph database explorer for the DSM framework.
@@ -77,7 +77,7 @@ Repository integrity validator and graph database explorer for the DSM framework
 
 ---
 
-### Take AI Bite, Human-AI Collaboration Framework
+### Take AI Bite: Human-AI Collaboration Framework
 **[Repository](https://github.com/albertodiazdurana/take-ai-bite)** | **[Website](https://take-ai-bite.com/)** | **[Blog](https://blog.take-ai-bite.com/)** | Python, Jupyter, Markdown
 
 A framework for human-AI collaboration where the human stays in control, grows through the work, and retains every lesson learned. 13 principles address specific failure modes in AI-assisted work, from review sizing to knowledge provenance to process transparency.
@@ -93,7 +93,7 @@ A framework for human-AI collaboration where the human stays in control, grows t
 
 ---
 
-### RAG Document Assistant — Production-Ready Retrieval-Augmented Generation
+### RAG Document Assistant: Production-Ready Retrieval-Augmented Generation
 **[Repository](https://github.com/albertodiazdurana/rag-document-assistant)** | LangChain, LangGraph, ChromaDB, FastAPI, MLflow, Streamlit
 
 A document Q&A system that reads your files (PDF, Markdown, TXT), understands their content, and answers questions accurately with source citations.
@@ -105,11 +105,11 @@ A document Q&A system that reads your files (PDF, Markdown, TXT), understands th
 - **Production Features**: FastAPI REST backend, async document processing, streaming responses
 - **German Language Support**: Multilingual embeddings and prompt templates for bilingual operation
 
-**Why it matters**: Demonstrates production RAG architecture with evaluation rigor; directly addresses the most in-demand skill (80%+ of Senior AI/ML roles require RAG experience).
+**Why it matters**: Demonstrates production RAG architecture with evaluation rigor; directly addresses one of the most in-demand skills for Senior AI/ML roles.
 
 ---
 
-### DevFlow Analyzer — Agentic AI for CI/CD & Developer Workflows
+### DevFlow Analyzer: Agentic AI for CI/CD & Developer Workflows
 **[Repository](https://github.com/albertodiazdurana/devflow-analyzer)** | **[Live App](https://devflow-analyzer.streamlit.app/)** | LangChain, LangGraph, PM4Py, MLflow, Streamlit
 
 An agentic ML system that analyzes CI/CD build data through process mining, identifies operational bottlenecks and failure patterns, and generates actionable insights using LLM-powered natural language generation.
@@ -123,11 +123,11 @@ An agentic ML system that analyzes CI/CD build data through process mining, iden
 - **Cost Efficiency**: GPT-4o-mini primary ($0.15/1M input tokens); GPT-4o for advanced analysis
 - **Architecture**: Modular design (process_analyzer, llm_provider, agent, evaluation); 30 commits, 6-day build cycle
 
-**Why it matters**: Demonstrates how agentic AI + structured workflow data can augment developer productivity—an approach closely aligned with **ML for developer tools and code-adjacent intelligence**.
+**Why it matters**: Demonstrates how agentic AI + structured workflow data can augment developer productivity, an approach closely aligned with **ML for developer tools and code-adjacent intelligence**.
 
 ---
 
-### Flower Classification — Few-Shot Transfer Learning with EfficientNetB0
+### Flower Classification: Few-Shot Transfer Learning with EfficientNetB0
 **[Repository](https://github.com/albertodiazdurana/efficientnet-flower-classification-transfer-learning)** | TensorFlow, EfficientNetB0, Transfer Learning
 
 Transfer learning for 102-class flower species identification using only ~10 labeled images per class.
@@ -143,7 +143,7 @@ Transfer learning for 102-class flower species identification using only ~10 lab
 
 ---
 
-### NLP Topic Modeling — Pre-LLM Text-to-Structure Innovation
+### NLP Topic Modeling: Pre-LLM Text-to-Structure Innovation
 **[Repository](https://github.com/albertodiazdurana/nlp-topic-modeling)** | NLTK, Gensim, scikit-learn
 
 Unsupervised text analysis converting Jira comments into structured attributes for process mining.
@@ -153,11 +153,11 @@ Unsupervised text analysis converting Jira comments into structured attributes f
 - **Pipeline**: Tokenization → lemmatization → bigram/trigram detection → stopword removal
 - **Output**: Case-level attributes with cluster assignments, dominant topics, top terms
 
-**Why it matters**: Early example (pre-LLM era) of combining NLP with sequential/event-based data—a transferable skill for ML on logs, traces, and code-adjacent artifacts.
+**Why it matters**: Early example (pre-LLM era) of combining NLP with sequential/event-based data, a transferable skill for ML on logs, traces, and code-adjacent artifacts.
 
 ---
 
-### Disaster Tweet Classification — From TF-IDF to Transformers
+### Disaster Tweet Classification: From TF-IDF to Transformers
 **[Repository](https://github.com/albertodiazdurana/tfidf-to-transformers-with-disaster-tweets)** | Sentence Transformers, GloVe, FastText, scikit-learn
 
 Comparative study of NLP evolution through binary classification of disaster-related tweets.
@@ -172,7 +172,7 @@ Comparative study of NLP evolution through binary classification of disaster-rel
 
 ---
 
-### German Adversarial Prompting — LLM Evaluation via Linguistic Impossibility
+### German Adversarial Prompting: LLM Evaluation via Linguistic Impossibility
 **[Repository](https://github.com/albertodiazdurana/german-adversarial-prompting)** | GPT-4o, Prompt Engineering
 
 Adversarial evaluation exploiting the German ß/SS round-trip impossibility to test LLM robustness.
@@ -217,7 +217,7 @@ Industrial defect detection: U-Net segmentation, autoencoder anomaly detection (
 
 Behavioral clustering for personalized rewards: 5,765 users, $23M CLV analyzed, 97.2% confidence.
 
-### AI in Data Science — Automation, Sentiment & Explainability
+### AI in Data Science: Automation, Sentiment & Explainability
 **[Repository](https://github.com/albertodiazdurana/AI-in-Data-Science)** | PyCaret, Hugging Face Transformers, SHAP, LIME
 
 Three-part evaluation of AI-assisted data science tools, each testing a different claim about automation.
@@ -230,7 +230,7 @@ Three-part evaluation of AI-assisted data science tools, each testing a differen
 
 Credit risk classification with SHAP interpretability: 80% accuracy, SMOTE for imbalance.
 
-### DSM Stress Tester — Methodology Validation Through Controlled Experiments
+### DSM Stress Tester: Methodology Validation Through Controlled Experiments
 **[Repository](https://github.com/albertodiazdurana/dsm-stress-tester)**
 
 Controlled stress-testing of DSM and Take AI Bite through designed experiments.
@@ -243,7 +243,7 @@ Controlled stress-testing of DSM and Take AI Bite through designed experiments.
 
 Production ETL converting BPM operational data into event logs: REST API extraction, deduplication, batch processing, PyInstaller deployment.
 
-### Industrial ML — Cement Strength Prediction
+### Industrial ML: Cement Strength Prediction
 **[Repository](https://github.com/albertodiazdurana/cement-strength-prediction-XGBoost)**
 
 XGBoost regression for 28-day compressive strength from XRD/XRF/PSD measurements.
@@ -299,23 +299,23 @@ XGBoost regression for 28-day compressive strength from XRD/XRF/PSD measurements
 
 ## EDUCATION & CERTIFICATIONS
 
-**AI Data Science Program** (LLM, RAG, Agentic AI) – Masterschool | 08.2025 - 02.2026
+**AI Data Science Program** (LLM, RAG, Agentic AI), Masterschool | 08.2025 - 02.2026
 Specialization in LLM integration, RAG systems, prompt engineering. LangChain, vector databases, embedding techniques.
 
-**MSc Process, Energy & Environmental Systems Engineering** – TU Berlin | 2010-2013
+**MSc Process, Energy & Environmental Systems Engineering**, TU Berlin | 2010-2013
 Specialization in thermo-economic modeling, exergy analysis, building energy systems optimization.
 
-**PhD Candidate, Energy Planning & Machine Learning** – TU Berlin | 2019-2021
+**PhD Candidate, Energy Planning & Machine Learning**, TU Berlin | 2019-2021
 Research: Energy access prediction using clustering and logistic regression. [CPOTE 2020 publication](https://github.com/albertodiazdurana/Prediction-of-cost-efficient-measures-to-improve-energy-access).
 
-**Diploma Mechanical Engineering** – Universidad de Los Andes, Colombia | 2001-2006
+**Diploma Mechanical Engineering**, Universidad de Los Andes, Colombia | 2001-2006
 
 **Certifications:**
-- AI Data Science Specialization (Masterschool / MSIT GmbH, 2026) – 1,400 hours, AZAV-certified
+- AI Data Science Specialization (Masterschool / MSIT GmbH, 2026), 1,400 hours, AZAV-certified
 - MLOps Specialization (DeepLearning.AI, 2024)
-- future Training & Consulting GmbH – Data Science with Python (2018)
+- future Training & Consulting GmbH, Data Science with Python (2018)
 - Data Analytics for Six Sigma (University of Amsterdam, 2017)
-- PMP – Project Management Professional (PMI, 2016)
+- PMP, Project Management Professional (PMI, 2016)
 
 ---
 
@@ -323,13 +323,13 @@ Research: Energy access prediction using clustering and logistic regression. [CP
 
 ---
 
-## 🌍 Languages
+## Languages
 
 Spanish (Native) | English (C2) | German (C2) | Portuguese (B2)
 
 ---
 
-## 📫 Connect
+## Connect
 
 [LinkedIn](https://linkedin.com/in/albertodiazdurana) | [GitHub](https://github.com/albertodiazdurana) | [Blog](https://blog.take-ai-bite.com/) | [Take AI Bite](https://take-ai-bite.com/)
 
