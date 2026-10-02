@@ -1,11 +1,11 @@
 # Machine Learning Systems & Agentic AI Portfolio
 
 **Alberto Diaz-Durana**
-Senior Data Scientist | AI Product Architect | Creator of Take AI Bite | 10+ Years Experience
+AI Solutions Architect | From requirements to delivered, governed AI | Creator of Take AI Bite | AI Enablement & Strategy
 
 Creator of [Take AI Bite](https://github.com/albertodiazdurana/take-ai-bite), a framework for human-AI collaboration where the human stays in control, grows through the work, and retains every lesson learned. Powered by a living methodology DSM (Deliberate Systematic Methodology) that governs the full lifecycle of AI-assisted projects, from research through implementation to governance.
 
-Data Scientist & AI Product Architect with 10+ years building production ML systems from scratch. End-to-end ML pipelines serving 35+ B2B customers (Alcemy). Expertise in NLP, agentic AI, process mining, and AI system design. Every architectural choice, experiment design, and evaluation in this portfolio is mine. Take AI Bite provided the structure that kept the collaboration disciplined, the decisions human, and the outcomes reproducible.
+Data Scientist & AI Solutions Architect with 10+ years building production ML systems from scratch. End-to-end ML pipelines serving 35+ B2B customers (Alcemy). Expertise in NLP, agentic AI, process mining, and AI system design. Every architectural choice, experiment design, and evaluation in this portfolio is mine. Take AI Bite provided the structure that kept the collaboration disciplined, the decisions human, and the outcomes reproducible.
 
 This portfolio demonstrates:
 - Designing ML systems from scratch
@@ -281,7 +281,8 @@ XGBoost regression for 28-day compressive strength from XRD/XRF/PSD measurements
 
 ## Professional Highlights
 
-- **Data Scientist & AI Product Architect, Take AI Bite** (2025-present): Creator of [Take AI Bite](https://github.com/albertodiazdurana/take-ai-bite) ([take-ai-bite.com](https://take-ai-bite.com/)), a framework for structured human-AI collaboration with 13 principles and a living methodology engine (DSM) governing a multi-repository ecosystem. Publishing at [take-ai-bite.com](https://take-ai-bite.com/) and [blog.take-ai-bite.com](https://blog.take-ai-bite.com/)
+- **AI Solutions Architect, Team Passerelle** (2026-present): Guiding companies through responsible AI adoption, working with management and employee representatives so the people whose work changes have a real say in how it changes. *Gute KI. Gute Arbeit.*
+- **Data Scientist & AI Solutions Architect, Take AI Bite** (2025-present): Creator of [Take AI Bite](https://github.com/albertodiazdurana/take-ai-bite) ([take-ai-bite.com](https://take-ai-bite.com/)), a framework for structured human-AI collaboration with 13 principles and a living methodology engine (DSM) governing a multi-repository ecosystem. Publishing at [take-ai-bite.com](https://take-ai-bite.com/) and [blog.take-ai-bite.com](https://blog.take-ai-bite.com/)
 - **Alcemy GmbH** (2024-2025): Deployed 5+ ML models optimizing cement production, cutting CO₂ emissions across 35+ customers
 - **Appian Software** (2021-2024): Led 10+ process mining assessments, reducing process times ~20% on average
 - **TU Berlin** (2019-2021): PhD research in energy access prediction; [CPOTE 2020 publication](https://github.com/albertodiazdurana/Prediction-of-cost-efficient-measures-to-improve-energy-access)
@@ -335,5 +336,3 @@ Spanish (Native) | English (C2) | German (C2) | Portuguese (B2)
 ---
 
 **Note**: This portfolio is intentionally systems-oriented rather than notebook-centric. Every decision, from system architecture to experiment design, is mine; [Take AI Bite](https://github.com/albertodiazdurana/take-ai-bite) is the structure that kept the process disciplined and the results reproducible.
-
-**Currently open to opportunities** in ML Engineering, Applied Research, and AI Product Development
